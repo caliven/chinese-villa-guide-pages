@@ -1,0 +1,1377 @@
+{
+  "project": "duplex-villa",
+  "schema": 1,
+  "kind": "户型",
+  "id": "default",
+  "title": "参考户型 · 中间对半",
+  "savedAt": "2026-12-13T14:18:48.664Z",
+  "value": {
+    "project": "duplex-villa",
+    "schema": 2,
+    "floors": [
+      {
+        "partitions": [],
+        "removedWalls": [],
+        "furniture": [
+          {
+            "kind": "fp-bed-double-1500",
+            "x": -6380,
+            "z": 10190,
+            "w": 1500,
+            "d": 2000,
+            "rotation": -1.5707963267948966,
+            "label": "双人床 1.5m",
+            "id": "west-fp-bed-double-1500-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -7180,
+            "z": 9200,
+            "w": 400,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -7180,
+            "z": 11180,
+            "w": 400,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -6635,
+            "z": 8430,
+            "w": 1390,
+            "d": 580,
+            "rotation": -3.141592653589793,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-0"
+          },
+          {
+            "kind": "fp-vanity",
+            "x": -4030,
+            "z": 8750,
+            "w": 800,
+            "d": 500,
+            "rotation": -1.5707963267948966,
+            "label": "浴室柜",
+            "id": "west-fp-vanity-0"
+          },
+          {
+            "kind": "fp-toilet",
+            "x": -3950,
+            "z": 9810,
+            "w": 390,
+            "d": 660,
+            "rotation": -1.5707963267948966,
+            "label": "马桶",
+            "id": "west-fp-toilet-0"
+          },
+          {
+            "kind": "fp-shower",
+            "x": -3500,
+            "z": 11110,
+            "w": 1400,
+            "d": 900,
+            "rotation": 0,
+            "label": "淋浴房",
+            "id": "west-fp-shower-0",
+            "showerShape": "inline",
+            "showerDoorSide": "front"
+          },
+          {
+            "kind": "fp-sofa-three",
+            "x": -6550,
+            "z": 2620,
+            "w": 2400,
+            "d": 900,
+            "rotation": 1.5707963267948966,
+            "label": "三人沙发",
+            "id": "west-fp-sofa-three-0"
+          },
+          {
+            "kind": "fp-sofa-two",
+            "x": -7900,
+            "z": 980,
+            "w": 1800,
+            "d": 880,
+            "rotation": -3.141592653589793,
+            "label": "双人沙发",
+            "id": "west-fp-sofa-two-0"
+          },
+          {
+            "kind": "fp-sofa-two",
+            "x": -7900,
+            "z": 4260,
+            "w": 1800,
+            "d": 880,
+            "rotation": 0,
+            "label": "双人沙发",
+            "id": "west-fp-sofa-two-1"
+          },
+          {
+            "kind": "fp-coffeetable",
+            "x": -7900,
+            "z": 2620,
+            "w": 1500,
+            "d": 900,
+            "rotation": 1.5707963267948966,
+            "label": "茶几",
+            "id": "west-fp-coffeetable-0"
+          },
+          {
+            "kind": "fp-tvstand",
+            "x": -10560,
+            "z": 2620,
+            "w": 2100,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "电视柜",
+            "id": "west-fp-tvstand-0"
+          },
+          {
+            "kind": "fp-tv-65",
+            "x": -10720,
+            "z": 2620,
+            "w": 1450,
+            "d": 80,
+            "rotation": -1.5707963267948966,
+            "label": "65 寸电视",
+            "id": "west-fp-tv-65-0",
+            "mountHeight": 750
+          },
+          {
+            "kind": "fp-table-six",
+            "x": -8750,
+            "z": 6450,
+            "w": 1800,
+            "d": 900,
+            "rotation": 0,
+            "label": "六人餐桌",
+            "id": "west-fp-table-six-0"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": -8150,
+            "z": 5680,
+            "w": 450,
+            "d": 480,
+            "rotation": -3.141592653589793,
+            "label": "餐椅",
+            "id": "west-fp-dining-chair-0"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": -8750,
+            "z": 5680,
+            "w": 450,
+            "d": 480,
+            "rotation": -3.141592653589793,
+            "label": "餐椅",
+            "id": "west-fp-dining-chair-1"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": -9350,
+            "z": 5680,
+            "w": 450,
+            "d": 480,
+            "rotation": -3.141592653589793,
+            "label": "餐椅",
+            "id": "west-fp-dining-chair-2"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": -8150,
+            "z": 7220,
+            "w": 450,
+            "d": 480,
+            "rotation": 0,
+            "label": "餐椅",
+            "id": "west-fp-dining-chair-3"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": -8750,
+            "z": 7220,
+            "w": 450,
+            "d": 480,
+            "rotation": 0,
+            "label": "餐椅",
+            "id": "west-fp-dining-chair-4"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": -9350,
+            "z": 7220,
+            "w": 450,
+            "d": 480,
+            "rotation": 0,
+            "label": "餐椅",
+            "id": "west-fp-dining-chair-5"
+          },
+          {
+            "kind": "fp-sideboard",
+            "x": -10560,
+            "z": 6450,
+            "w": 2820,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "餐边柜",
+            "id": "west-fp-sideboard-0"
+          },
+          {
+            "kind": "fp-fridge",
+            "x": -7970,
+            "z": 8570,
+            "w": 700,
+            "d": 700,
+            "rotation": 1.5707963267948966,
+            "label": "冰箱",
+            "id": "west-fp-fridge-0"
+          },
+          {
+            "kind": "fp-counter",
+            "x": -8865,
+            "z": 11260,
+            "w": 2490,
+            "d": 600,
+            "rotation": 0,
+            "label": "橱柜台面",
+            "id": "west-fp-counter-0"
+          },
+          {
+            "kind": "fp-ksink",
+            "x": -8900,
+            "z": 11260,
+            "w": 800,
+            "d": 450,
+            "rotation": 0,
+            "label": "水槽",
+            "id": "west-fp-ksink-0"
+          },
+          {
+            "kind": "fp-counter",
+            "x": -10460,
+            "z": 9550,
+            "w": 2720,
+            "d": 600,
+            "rotation": -1.5707963267948966,
+            "label": "橱柜台面",
+            "id": "west-fp-counter-1"
+          },
+          {
+            "kind": "fp-stove",
+            "x": -10460,
+            "z": 9500,
+            "w": 750,
+            "d": 450,
+            "rotation": -1.5707963267948966,
+            "label": "燃气灶",
+            "id": "west-fp-stove-0"
+          },
+          {
+            "kind": "fp-bed-double-1500",
+            "x": 6380,
+            "z": 10190,
+            "w": 1500,
+            "d": 2000,
+            "rotation": 1.5707963267948966,
+            "label": "双人床 1.5m",
+            "id": "east-fp-bed-double-1500-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 7180,
+            "z": 9200,
+            "w": 400,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 7180,
+            "z": 11180,
+            "w": 400,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 6635,
+            "z": 8430,
+            "w": 1390,
+            "d": 580,
+            "rotation": 3.141592653589793,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-0"
+          },
+          {
+            "kind": "fp-vanity",
+            "x": 4030,
+            "z": 8750,
+            "w": 800,
+            "d": 500,
+            "rotation": 1.5707963267948966,
+            "label": "浴室柜",
+            "id": "east-fp-vanity-0"
+          },
+          {
+            "kind": "fp-toilet",
+            "x": 3950,
+            "z": 9810,
+            "w": 390,
+            "d": 660,
+            "rotation": 1.5707963267948966,
+            "label": "马桶",
+            "id": "east-fp-toilet-0"
+          },
+          {
+            "kind": "fp-shower",
+            "x": 3500,
+            "z": 11110,
+            "w": 1400,
+            "d": 900,
+            "rotation": 0,
+            "label": "淋浴房",
+            "id": "east-fp-shower-0",
+            "showerShape": "inline",
+            "showerDoorSide": "front"
+          },
+          {
+            "kind": "fp-sofa-three",
+            "x": 6550,
+            "z": 2620,
+            "w": 2400,
+            "d": 900,
+            "rotation": -1.5707963267948966,
+            "label": "三人沙发",
+            "id": "east-fp-sofa-three-0"
+          },
+          {
+            "kind": "fp-sofa-two",
+            "x": 7900,
+            "z": 980,
+            "w": 1800,
+            "d": 880,
+            "rotation": 3.141592653589793,
+            "label": "双人沙发",
+            "id": "east-fp-sofa-two-0"
+          },
+          {
+            "kind": "fp-sofa-two",
+            "x": 7900,
+            "z": 4260,
+            "w": 1800,
+            "d": 880,
+            "rotation": 0,
+            "label": "双人沙发",
+            "id": "east-fp-sofa-two-1"
+          },
+          {
+            "kind": "fp-coffeetable",
+            "x": 7900,
+            "z": 2620,
+            "w": 1500,
+            "d": 900,
+            "rotation": -1.5707963267948966,
+            "label": "茶几",
+            "id": "east-fp-coffeetable-0"
+          },
+          {
+            "kind": "fp-tvstand",
+            "x": 10560,
+            "z": 2620,
+            "w": 2100,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "电视柜",
+            "id": "east-fp-tvstand-0"
+          },
+          {
+            "kind": "fp-tv-65",
+            "x": 10720,
+            "z": 2620,
+            "w": 1450,
+            "d": 80,
+            "rotation": 1.5707963267948966,
+            "label": "65 寸电视",
+            "id": "east-fp-tv-65-0",
+            "mountHeight": 750
+          },
+          {
+            "kind": "fp-table-six",
+            "x": 8750,
+            "z": 6450,
+            "w": 1800,
+            "d": 900,
+            "rotation": 0,
+            "label": "六人餐桌",
+            "id": "east-fp-table-six-0"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": 8150,
+            "z": 5680,
+            "w": 450,
+            "d": 480,
+            "rotation": 3.141592653589793,
+            "label": "餐椅",
+            "id": "east-fp-dining-chair-0"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": 8750,
+            "z": 5680,
+            "w": 450,
+            "d": 480,
+            "rotation": 3.141592653589793,
+            "label": "餐椅",
+            "id": "east-fp-dining-chair-1"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": 9350,
+            "z": 5680,
+            "w": 450,
+            "d": 480,
+            "rotation": 3.141592653589793,
+            "label": "餐椅",
+            "id": "east-fp-dining-chair-2"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": 8150,
+            "z": 7220,
+            "w": 450,
+            "d": 480,
+            "rotation": 0,
+            "label": "餐椅",
+            "id": "east-fp-dining-chair-3"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": 8750,
+            "z": 7220,
+            "w": 450,
+            "d": 480,
+            "rotation": 0,
+            "label": "餐椅",
+            "id": "east-fp-dining-chair-4"
+          },
+          {
+            "kind": "fp-dining-chair",
+            "x": 9350,
+            "z": 7220,
+            "w": 450,
+            "d": 480,
+            "rotation": 0,
+            "label": "餐椅",
+            "id": "east-fp-dining-chair-5"
+          },
+          {
+            "kind": "fp-sideboard",
+            "x": 10560,
+            "z": 6450,
+            "w": 2820,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "餐边柜",
+            "id": "east-fp-sideboard-0"
+          },
+          {
+            "kind": "fp-fridge",
+            "x": 7970,
+            "z": 8570,
+            "w": 700,
+            "d": 700,
+            "rotation": -1.5707963267948966,
+            "label": "冰箱",
+            "id": "east-fp-fridge-0"
+          },
+          {
+            "kind": "fp-counter",
+            "x": 8865,
+            "z": 11260,
+            "w": 2490,
+            "d": 600,
+            "rotation": 0,
+            "label": "橱柜台面",
+            "id": "east-fp-counter-0"
+          },
+          {
+            "kind": "fp-ksink",
+            "x": 8900,
+            "z": 11260,
+            "w": 800,
+            "d": 450,
+            "rotation": 0,
+            "label": "水槽",
+            "id": "east-fp-ksink-0"
+          },
+          {
+            "kind": "fp-counter",
+            "x": 10460,
+            "z": 9550,
+            "w": 2720,
+            "d": 600,
+            "rotation": 1.5707963267948966,
+            "label": "橱柜台面",
+            "id": "east-fp-counter-1"
+          },
+          {
+            "kind": "fp-stove",
+            "x": 10460,
+            "z": 9500,
+            "w": 750,
+            "d": 450,
+            "rotation": 1.5707963267948966,
+            "label": "燃气灶",
+            "id": "east-fp-stove-0"
+          },
+          {
+            "kind": "fp-offering-table",
+            "x": 0,
+            "z": 4630,
+            "w": 1600,
+            "d": 500,
+            "rotation": 0,
+            "label": "落地供桌",
+            "id": "hall-fp-offering-table-0"
+          }
+        ]
+      },
+      {
+        "partitions": [],
+        "removedWalls": [],
+        "furniture": [
+          {
+            "kind": "fp-bed-double-1500",
+            "x": -6380,
+            "z": 10190,
+            "w": 1500,
+            "d": 2000,
+            "rotation": -1.5707963267948966,
+            "label": "双人床 1.5m",
+            "id": "west-fp-bed-double-1500-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -7180,
+            "z": 9200,
+            "w": 400,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -7180,
+            "z": 11180,
+            "w": 400,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -6635,
+            "z": 8430,
+            "w": 1390,
+            "d": 580,
+            "rotation": -3.141592653589793,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-0"
+          },
+          {
+            "kind": "fp-vanity",
+            "x": -4030,
+            "z": 8750,
+            "w": 800,
+            "d": 500,
+            "rotation": -1.5707963267948966,
+            "label": "浴室柜",
+            "id": "west-fp-vanity-0"
+          },
+          {
+            "kind": "fp-toilet",
+            "x": -3950,
+            "z": 9810,
+            "w": 390,
+            "d": 660,
+            "rotation": -1.5707963267948966,
+            "label": "马桶",
+            "id": "west-fp-toilet-0"
+          },
+          {
+            "kind": "fp-shower",
+            "x": -3500,
+            "z": 11110,
+            "w": 1400,
+            "d": 900,
+            "rotation": 0,
+            "label": "淋浴房",
+            "id": "west-fp-shower-0",
+            "showerShape": "inline",
+            "showerDoorSide": "front"
+          },
+          {
+            "kind": "fp-bed-double-1800",
+            "x": -5680,
+            "z": 2560,
+            "w": 1800,
+            "d": 2000,
+            "rotation": -1.5707963267948966,
+            "label": "双人床 1.8m",
+            "id": "west-fp-bed-double-1800-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -6480,
+            "z": 1410,
+            "w": 420,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-2"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -6480,
+            "z": 3710,
+            "w": 420,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-3"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -5465,
+            "z": 4590,
+            "w": 2330,
+            "d": 580,
+            "rotation": 0,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -420,
+            "z": 2360,
+            "w": 4240,
+            "d": 600,
+            "rotation": 1.5707963267948966,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-2"
+          },
+          {
+            "kind": "fp-dresser",
+            "x": -2150,
+            "z": 1120,
+            "w": 960,
+            "d": 420,
+            "rotation": -1.5707963267948966,
+            "label": "梳妆台",
+            "id": "west-fp-dresser-0"
+          },
+          {
+            "kind": "fp-chair",
+            "x": -1590,
+            "z": 1120,
+            "w": 450,
+            "d": 480,
+            "rotation": 1.5707963267948966,
+            "label": "椅子",
+            "id": "west-fp-chair-0"
+          },
+          {
+            "kind": "fp-storage-cabinet",
+            "x": -1190,
+            "z": 4680,
+            "w": 940,
+            "d": 400,
+            "rotation": 0,
+            "label": "储物柜",
+            "id": "west-fp-storage-cabinet-0"
+          },
+          {
+            "kind": "fp-sofa-three",
+            "x": -10275,
+            "z": 6400,
+            "w": 2200,
+            "d": 850,
+            "rotation": -1.5707963267948966,
+            "label": "三人沙发",
+            "id": "west-fp-sofa-three-0"
+          },
+          {
+            "kind": "fp-coffeetable",
+            "x": -9330,
+            "z": 6400,
+            "w": 1150,
+            "d": 600,
+            "rotation": -1.5707963267948966,
+            "label": "茶几",
+            "id": "west-fp-coffeetable-0"
+          },
+          {
+            "kind": "fp-desk-long",
+            "x": -9030,
+            "z": 11260,
+            "w": 1550,
+            "d": 600,
+            "rotation": 0,
+            "label": "长书桌",
+            "id": "west-fp-desk-long-0"
+          },
+          {
+            "kind": "fp-officechair",
+            "x": -9030,
+            "z": 10500,
+            "w": 620,
+            "d": 620,
+            "rotation": -3.141592653589793,
+            "label": "办公椅",
+            "id": "west-fp-officechair-0"
+          },
+          {
+            "kind": "fp-bookshelf-large",
+            "x": -10585,
+            "z": 9720,
+            "w": 1600,
+            "d": 350,
+            "rotation": -1.5707963267948966,
+            "label": "大书架",
+            "id": "west-fp-bookshelf-large-0"
+          },
+          {
+            "kind": "fp-bed-double-1500",
+            "x": 6380,
+            "z": 10190,
+            "w": 1500,
+            "d": 2000,
+            "rotation": 1.5707963267948966,
+            "label": "双人床 1.5m",
+            "id": "east-fp-bed-double-1500-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 7180,
+            "z": 9200,
+            "w": 400,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 7180,
+            "z": 11180,
+            "w": 400,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 6635,
+            "z": 8430,
+            "w": 1390,
+            "d": 580,
+            "rotation": 3.141592653589793,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-0"
+          },
+          {
+            "kind": "fp-vanity",
+            "x": 4030,
+            "z": 8750,
+            "w": 800,
+            "d": 500,
+            "rotation": 1.5707963267948966,
+            "label": "浴室柜",
+            "id": "east-fp-vanity-0"
+          },
+          {
+            "kind": "fp-toilet",
+            "x": 3950,
+            "z": 9810,
+            "w": 390,
+            "d": 660,
+            "rotation": 1.5707963267948966,
+            "label": "马桶",
+            "id": "east-fp-toilet-0"
+          },
+          {
+            "kind": "fp-shower",
+            "x": 3500,
+            "z": 11110,
+            "w": 1400,
+            "d": 900,
+            "rotation": 0,
+            "label": "淋浴房",
+            "id": "east-fp-shower-0",
+            "showerShape": "inline",
+            "showerDoorSide": "front"
+          },
+          {
+            "kind": "fp-bed-double-1800",
+            "x": 5680,
+            "z": 2560,
+            "w": 1800,
+            "d": 2000,
+            "rotation": 1.5707963267948966,
+            "label": "双人床 1.8m",
+            "id": "east-fp-bed-double-1800-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 6480,
+            "z": 1410,
+            "w": 420,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-2"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 6480,
+            "z": 3710,
+            "w": 420,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-3"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 5465,
+            "z": 4590,
+            "w": 2330,
+            "d": 580,
+            "rotation": 0,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 420,
+            "z": 2360,
+            "w": 4240,
+            "d": 600,
+            "rotation": -1.5707963267948966,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-2"
+          },
+          {
+            "kind": "fp-dresser",
+            "x": 2150,
+            "z": 1120,
+            "w": 960,
+            "d": 420,
+            "rotation": 1.5707963267948966,
+            "label": "梳妆台",
+            "id": "east-fp-dresser-0"
+          },
+          {
+            "kind": "fp-chair",
+            "x": 1590,
+            "z": 1120,
+            "w": 450,
+            "d": 480,
+            "rotation": -1.5707963267948966,
+            "label": "椅子",
+            "id": "east-fp-chair-0"
+          },
+          {
+            "kind": "fp-storage-cabinet",
+            "x": 1190,
+            "z": 4680,
+            "w": 940,
+            "d": 400,
+            "rotation": 0,
+            "label": "储物柜",
+            "id": "east-fp-storage-cabinet-0"
+          },
+          {
+            "kind": "fp-sofa-three",
+            "x": 10275,
+            "z": 6400,
+            "w": 2200,
+            "d": 850,
+            "rotation": 1.5707963267948966,
+            "label": "三人沙发",
+            "id": "east-fp-sofa-three-0"
+          },
+          {
+            "kind": "fp-coffeetable",
+            "x": 9330,
+            "z": 6400,
+            "w": 1150,
+            "d": 600,
+            "rotation": 1.5707963267948966,
+            "label": "茶几",
+            "id": "east-fp-coffeetable-0"
+          },
+          {
+            "kind": "fp-desk-long",
+            "x": 9030,
+            "z": 11260,
+            "w": 1550,
+            "d": 600,
+            "rotation": 0,
+            "label": "长书桌",
+            "id": "east-fp-desk-long-0"
+          },
+          {
+            "kind": "fp-officechair",
+            "x": 9030,
+            "z": 10500,
+            "w": 620,
+            "d": 620,
+            "rotation": 3.141592653589793,
+            "label": "办公椅",
+            "id": "east-fp-officechair-0"
+          },
+          {
+            "kind": "fp-bookshelf-large",
+            "x": 10585,
+            "z": 9720,
+            "w": 1600,
+            "d": 350,
+            "rotation": 1.5707963267948966,
+            "label": "大书架",
+            "id": "east-fp-bookshelf-large-0"
+          }
+        ]
+      },
+      {
+        "partitions": [],
+        "removedWalls": [],
+        "furniture": [
+          {
+            "kind": "fp-bed-double-1500",
+            "x": -6380,
+            "z": 10190,
+            "w": 1500,
+            "d": 2000,
+            "rotation": -1.5707963267948966,
+            "label": "双人床 1.5m",
+            "id": "west-fp-bed-double-1500-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -7180,
+            "z": 9200,
+            "w": 400,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -7180,
+            "z": 11180,
+            "w": 400,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -6635,
+            "z": 8430,
+            "w": 1390,
+            "d": 580,
+            "rotation": -3.141592653589793,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-0"
+          },
+          {
+            "kind": "fp-vanity",
+            "x": -4030,
+            "z": 8750,
+            "w": 800,
+            "d": 500,
+            "rotation": -1.5707963267948966,
+            "label": "浴室柜",
+            "id": "west-fp-vanity-0"
+          },
+          {
+            "kind": "fp-toilet",
+            "x": -3950,
+            "z": 9810,
+            "w": 390,
+            "d": 660,
+            "rotation": -1.5707963267948966,
+            "label": "马桶",
+            "id": "west-fp-toilet-0"
+          },
+          {
+            "kind": "fp-shower",
+            "x": -3500,
+            "z": 11110,
+            "w": 1400,
+            "d": 900,
+            "rotation": 0,
+            "label": "淋浴房",
+            "id": "west-fp-shower-0",
+            "showerShape": "inline",
+            "showerDoorSide": "front"
+          },
+          {
+            "kind": "fp-bed-double-1800",
+            "x": -5680,
+            "z": 2560,
+            "w": 1800,
+            "d": 2000,
+            "rotation": -1.5707963267948966,
+            "label": "双人床 1.8m",
+            "id": "west-fp-bed-double-1800-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -6480,
+            "z": 1410,
+            "w": 420,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-2"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": -6480,
+            "z": 3710,
+            "w": 420,
+            "d": 400,
+            "rotation": -1.5707963267948966,
+            "label": "床头柜",
+            "id": "west-fp-nightstand-3"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -5465,
+            "z": 4590,
+            "w": 2330,
+            "d": 580,
+            "rotation": 0,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -420,
+            "z": 2360,
+            "w": 4240,
+            "d": 600,
+            "rotation": 1.5707963267948966,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-2"
+          },
+          {
+            "kind": "fp-dresser",
+            "x": -2150,
+            "z": 1120,
+            "w": 960,
+            "d": 420,
+            "rotation": -1.5707963267948966,
+            "label": "梳妆台",
+            "id": "west-fp-dresser-0"
+          },
+          {
+            "kind": "fp-chair",
+            "x": -1590,
+            "z": 1120,
+            "w": 450,
+            "d": 480,
+            "rotation": 1.5707963267948966,
+            "label": "椅子",
+            "id": "west-fp-chair-0"
+          },
+          {
+            "kind": "fp-storage-cabinet",
+            "x": -1190,
+            "z": 4680,
+            "w": 940,
+            "d": 400,
+            "rotation": 0,
+            "label": "储物柜",
+            "id": "west-fp-storage-cabinet-0"
+          },
+          {
+            "kind": "fp-sofa-three",
+            "x": -10275,
+            "z": 3620,
+            "w": 2200,
+            "d": 850,
+            "rotation": -1.5707963267948966,
+            "label": "三人沙发",
+            "id": "west-fp-sofa-three-0"
+          },
+          {
+            "kind": "fp-coffeetable",
+            "x": -9330,
+            "z": 3620,
+            "w": 1150,
+            "d": 600,
+            "rotation": -1.5707963267948966,
+            "label": "茶几",
+            "id": "west-fp-coffeetable-0"
+          },
+          {
+            "kind": "fp-desk",
+            "x": -8900,
+            "z": 11260,
+            "w": 1200,
+            "d": 600,
+            "rotation": 0,
+            "label": "书桌",
+            "id": "west-fp-desk-0"
+          },
+          {
+            "kind": "fp-chair",
+            "x": -8900,
+            "z": 10590,
+            "w": 450,
+            "d": 480,
+            "rotation": -3.141592653589793,
+            "label": "椅子",
+            "id": "west-fp-chair-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": -10460,
+            "z": 9730,
+            "w": 2000,
+            "d": 600,
+            "rotation": -1.5707963267948966,
+            "label": "衣柜",
+            "id": "west-fp-wardrobe-3"
+          },
+          {
+            "kind": "fp-bed-double-1500",
+            "x": 6380,
+            "z": 10190,
+            "w": 1500,
+            "d": 2000,
+            "rotation": 1.5707963267948966,
+            "label": "双人床 1.5m",
+            "id": "east-fp-bed-double-1500-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 7180,
+            "z": 9200,
+            "w": 400,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 7180,
+            "z": 11180,
+            "w": 400,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 6635,
+            "z": 8430,
+            "w": 1390,
+            "d": 580,
+            "rotation": 3.141592653589793,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-0"
+          },
+          {
+            "kind": "fp-vanity",
+            "x": 4030,
+            "z": 8750,
+            "w": 800,
+            "d": 500,
+            "rotation": 1.5707963267948966,
+            "label": "浴室柜",
+            "id": "east-fp-vanity-0"
+          },
+          {
+            "kind": "fp-toilet",
+            "x": 3950,
+            "z": 9810,
+            "w": 390,
+            "d": 660,
+            "rotation": 1.5707963267948966,
+            "label": "马桶",
+            "id": "east-fp-toilet-0"
+          },
+          {
+            "kind": "fp-shower",
+            "x": 3500,
+            "z": 11110,
+            "w": 1400,
+            "d": 900,
+            "rotation": 0,
+            "label": "淋浴房",
+            "id": "east-fp-shower-0",
+            "showerShape": "inline",
+            "showerDoorSide": "front"
+          },
+          {
+            "kind": "fp-bed-double-1800",
+            "x": 5680,
+            "z": 2560,
+            "w": 1800,
+            "d": 2000,
+            "rotation": 1.5707963267948966,
+            "label": "双人床 1.8m",
+            "id": "east-fp-bed-double-1800-0"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 6480,
+            "z": 1410,
+            "w": 420,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-2"
+          },
+          {
+            "kind": "fp-nightstand",
+            "x": 6480,
+            "z": 3710,
+            "w": 420,
+            "d": 400,
+            "rotation": 1.5707963267948966,
+            "label": "床头柜",
+            "id": "east-fp-nightstand-3"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 5465,
+            "z": 4590,
+            "w": 2330,
+            "d": 580,
+            "rotation": 0,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 420,
+            "z": 2360,
+            "w": 4240,
+            "d": 600,
+            "rotation": -1.5707963267948966,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-2"
+          },
+          {
+            "kind": "fp-dresser",
+            "x": 2150,
+            "z": 1120,
+            "w": 960,
+            "d": 420,
+            "rotation": 1.5707963267948966,
+            "label": "梳妆台",
+            "id": "east-fp-dresser-0"
+          },
+          {
+            "kind": "fp-chair",
+            "x": 1590,
+            "z": 1120,
+            "w": 450,
+            "d": 480,
+            "rotation": -1.5707963267948966,
+            "label": "椅子",
+            "id": "east-fp-chair-0"
+          },
+          {
+            "kind": "fp-storage-cabinet",
+            "x": 1190,
+            "z": 4680,
+            "w": 940,
+            "d": 400,
+            "rotation": 0,
+            "label": "储物柜",
+            "id": "east-fp-storage-cabinet-0"
+          },
+          {
+            "kind": "fp-sofa-three",
+            "x": 10275,
+            "z": 3620,
+            "w": 2200,
+            "d": 850,
+            "rotation": 1.5707963267948966,
+            "label": "三人沙发",
+            "id": "east-fp-sofa-three-0"
+          },
+          {
+            "kind": "fp-coffeetable",
+            "x": 9330,
+            "z": 3620,
+            "w": 1150,
+            "d": 600,
+            "rotation": 1.5707963267948966,
+            "label": "茶几",
+            "id": "east-fp-coffeetable-0"
+          },
+          {
+            "kind": "fp-desk",
+            "x": 8900,
+            "z": 11260,
+            "w": 1200,
+            "d": 600,
+            "rotation": 0,
+            "label": "书桌",
+            "id": "east-fp-desk-0"
+          },
+          {
+            "kind": "fp-chair",
+            "x": 8900,
+            "z": 10590,
+            "w": 450,
+            "d": 480,
+            "rotation": 3.141592653589793,
+            "label": "椅子",
+            "id": "east-fp-chair-1"
+          },
+          {
+            "kind": "fp-wardrobe",
+            "x": 10460,
+            "z": 9730,
+            "w": 2000,
+            "d": 600,
+            "rotation": 1.5707963267948966,
+            "label": "衣柜",
+            "id": "east-fp-wardrobe-3"
+          }
+        ]
+      }
+    ],
+    "preset": "reference"
+  }
+}
